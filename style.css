@@ -1,0 +1,40 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url(https://cdn.pixabay.com/animation/2025/02/20/20/10/20-10-19-416_512.gif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.player {
+  text-align: center;
+  background-image: url(https://t4.ftcdn.net/jpg/04/17/30/01/360_F_417300125_IuLbNIyPcf1WX36Lp2GXQyJ7rwEDvC14.jpg);
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+button {
+  background: #444;
+  border: none;
+  color: white;
+  padding: 12px;
+  margin: 10px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00c3ff;
+}
+
+input[type="range"] {
+  width: 100%;
+  margin: 10px 0;
+}
